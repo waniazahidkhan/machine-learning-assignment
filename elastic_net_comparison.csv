@@ -1,0 +1,4 @@
+dataset,elastic_net_pr_auc,best_non_elastic_regularization,best_non_elastic_pr_auc,elastic_net_margin,elastic_net_outperformed_l1_l2
+uci_epileptic_recognition,0.4517193211636848,l2_ridge,0.453040210397574,-0.0013208892338891776,False
+dataset3_statistical_features,0.9916666666666666,l1_lasso,0.9954545454545454,-0.0037878787878787845,False
+epilepsy_federated_features,0.4505212026038644,l2_ridge,0.4505222318825866,-1.0292787221977129e-06,False

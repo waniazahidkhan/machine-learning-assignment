@@ -1,0 +1,10 @@
+dataset,technique,precision_change_vs_none,recall_change_vs_none,f1_change_vs_none,pr_auc_change_vs_none
+dataset3_statistical_features,class_weight_balanced,0.0,0.0,0.0,0.0
+dataset3_statistical_features,none,0.0,0.0,0.0,0.0
+dataset3_statistical_features,random_undersampling,0.0,0.0,0.0,0.0
+epilepsy_federated_features,class_weight_balanced,0.450841082436527,0.49721528711350105,0.4728939869949587,1.1485902693397776e-06
+epilepsy_federated_features,none,0.0,0.0,0.0,0.0
+epilepsy_federated_features,random_undersampling,0.4510352933042967,0.5011714999039755,0.4747834946510443,-0.0007241417637733893
+uci_epileptic_recognition,class_weight_balanced,-0.6239439751000445,0.3978260869565218,0.2606095679012346,-0.007286339699850819
+uci_epileptic_recognition,none,0.0,0.0,0.0,0.0
+uci_epileptic_recognition,random_undersampling,-0.6498374864572047,0.3695652173913044,0.23285849952516618,-0.024504242125125253

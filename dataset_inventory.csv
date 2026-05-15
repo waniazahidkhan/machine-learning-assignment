@@ -1,0 +1,4 @@
+dataset,file,size_mb,rows,features,target,classes,feature_type
+uci_epileptic_recognition,data.csv,7.28,11500,179,y,"{1: np.int64(2300), 2: np.int64(2300), 3: np.int64(2300), 4: np.int64(2300), 5: np.int64(2300)}",Raw time-series EEG window features (X1-X178).
+dataset3_statistical_features,dataset3.csv,0.02,200,11,class,"{'Healthy': np.int64(100), 'Seizure': np.int64(100)}","Extracted statistical EEG features (min, max, mean, std, RMS, etc.)."
+epilepsy_federated_features,epilepsy_federated_dataset.csv,245.29,289010,51,Multi_Class_Label,"{0: np.int64(158835), 1: np.int64(43336), 2: np.int64(57905), 3: np.int64(28934)}","Statistical, spectral, entropy, wavelet, clinical, and seizure-history features."

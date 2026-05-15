@@ -1,0 +1,5 @@
+question,answer
+Does preprocessing order affect results?,Preprocessing order changed validation PR-AUC by more than 0.01 on 1 of 3 datasets.
+Which regularization generalizes best across datasets?,"Based on mean validation rank and PR-AUC, the best overall regularization is l2_ridge."
+Does Elastic Net consistently outperform L1/L2?,Elastic Net outperformed both L1 and L2 on 0 of 3 datasets.
+How does imbalance handling interact with regularization?,Use regularization_imbalance_interaction_df: positive recall change with negative precision change indicates the common recall/precision tradeoff from class weighting.

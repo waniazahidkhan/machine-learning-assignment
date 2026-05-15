@@ -1,0 +1,10 @@
+dataset,regularization,precision_change_with_class_weight,recall_change_with_class_weight,f1_change_with_class_weight,pr_auc_change_with_class_weight,sparsity_change_with_class_weight
+uci_epileptic_recognition,l1_lasso,-0.6134596695821185,0.4043478260869565,0.2720926542916071,-0.005432882546870854,-3.33
+uci_epileptic_recognition,l2_ridge,-0.6248060297051652,0.3978260869565218,0.2599867342790509,-0.007480831623138784,0.0
+uci_epileptic_recognition,elastic_net,-0.6230769230769231,0.3978260869565218,0.26123456790123456,-0.006195816010412858,0.0
+dataset3_statistical_features,l1_lasso,0.0,0.0,0.0,0.0,0.0
+dataset3_statistical_features,l2_ridge,0.0,0.0,0.0,0.0,0.0
+dataset3_statistical_features,elastic_net,0.0,0.0,0.0,0.0,0.0
+epilepsy_federated_features,l1_lasso,0.4509926854754441,0.49733051661225275,0.47302950041099645,2.7019251195303795e-06,0.0
+epilepsy_federated_features,l2_ridge,0.450841082436527,0.49721528711350105,0.4728939869949587,1.0288159519311613e-06,0.0
+epilepsy_federated_features,elastic_net,0.45093189339836265,0.49717687728058385,0.47292656192911947,-1.3709027185115907e-06,0.0

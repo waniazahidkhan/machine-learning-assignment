@@ -1,0 +1,10 @@
+dataset,scenario,train_f1,validation_f1,f1_gap_train_minus_val,train_pr_auc,validation_pr_auc,pr_auc_gap_train_minus_val
+dataset3_statistical_features,overfit_weak_regularization_all_features,1.0,0.9474,0.0526,1.0,0.9917,0.0083
+dataset3_statistical_features,reference_moderate_regularization,0.9916,0.9474,0.0442,1.0,0.99,0.01
+dataset3_statistical_features,underfit_strong_regularization_limited_features,0.8571,0.8571,0.0,0.9979,0.9951,0.0028
+epilepsy_federated_features,overfit_weak_regularization_all_features,0.0,0.0,0.0,0.4567,0.45,0.0067
+epilepsy_federated_features,reference_moderate_regularization,0.0,0.0,0.0,0.4567,0.45,0.0067
+epilepsy_federated_features,underfit_strong_regularization_limited_features,0.0,0.0,0.0,0.454,0.45,0.004
+uci_epileptic_recognition,overfit_weak_regularization_all_features,0.3433,0.2357,0.1076,0.5692,0.4155,0.1537
+uci_epileptic_recognition,reference_moderate_regularization,0.2903,0.2162,0.0741,0.5802,0.4528,0.1274
+uci_epileptic_recognition,underfit_strong_regularization_limited_features,0.0356,0.0256,0.01,0.4999,0.4313,0.0686

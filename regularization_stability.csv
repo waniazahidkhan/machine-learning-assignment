@@ -1,0 +1,4 @@
+regularization,mean_validation_pr_auc,std_validation_pr_auc,mean_validation_f1,std_validation_f1,mean_sparsity_pct
+l1_lasso,0.6323,0.2568,0.3461,0.4268,28.69
+l2_ridge,0.6317,0.2545,0.3487,0.4252,0.0
+elastic_net,0.6313,0.2548,0.3487,0.4252,7.17
